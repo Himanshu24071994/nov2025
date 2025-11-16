@@ -5,7 +5,14 @@ terraform {
       version = "4.52.0"
     }
   }
-}
+  backend "azurerm" {
+    resource_group_name   = "Himanshubk"      
+    storage_account_name  = "himanshustoarge"     
+    container_name        = "himanshu"              
+    key                   = "terraform.tfstate"    
+  }
+  }
+
 
 provider "azurerm" {
   features {}
